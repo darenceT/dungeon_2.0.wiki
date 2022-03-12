@@ -1,24 +1,26 @@
 Intro
 - New Game --> Instructions
-- Load Game
+- Load Game --> (Play)
 - Settings --> Config
 
 Instructions
 - (OK) --> Hero Select
 
 Hero Select
-- Thief
-- Priestess
-- Warrior
+- Thief --> Enter Name
+- Priestess --> Enter Name
+- Warrior --> Enter Name
 
-Config (TODO)
+Enter Name --> (Play)
+
+Config (TODO) --> Intro
 
 ***
 
 Pause
-- Continue
-- Save
-- Reset
+- Continue --> (Play)
+- Save --> Pause
+- Reset --> (Play)
 
 ***
 
