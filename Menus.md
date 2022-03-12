@@ -11,7 +11,7 @@ Hero Select
 - Priestess --> Enter Name
 - Warrior --> Enter Name
 
-Enter Name --> (Play)
+Enter Name (TODO) --> (Play)
 
 Config (TODO) --> Intro
 
